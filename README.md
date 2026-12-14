@@ -47,3 +47,5 @@ List of tools and techniques for working with relational databases inspired by o
 ## <a name="resources"></a>Resources
 
 - [Curated SQL Learning Resources on Hackr.io](https://hackr.io/tutorials/learn-sql) - Programming Community Curated Resources for learning SQL
+
+- [Xtraszone SQL Course](https://xtraszone.com/courses/sql/) - Portable SQL from SELECT to joins, grouping, transactions and indexes, then how Postgres, MySQL, SQLite and SQL Server differ.
