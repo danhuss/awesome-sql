@@ -56,6 +56,7 @@ List of tools and techniques for working with relational databases inspired by o
 - [WhoDB](https://github.com/clidey/whodb) - SQL/NoSQL/Graph/Cache/Object data explorer with AI-powered chat + other useful features
 - [ThalamusDB](https://github.com/itrummer/thalamusdb) - SQL with AI operators on text, images, and sound files.
 - [SlowQL](https://github.com/makroumi/slowql) - SQL static analyzer with extensive rules for security, performance, and quality. Zero dependencies, completely offline.
+- [sql-rewrite-scorecard](https://github.com/zuhalsicim/sql-rewrite-scorecard) - Formally verified (Lean 4 + Python) SQL static analyzer, CLI, pre-commit hook, and GitHub Action that catches unsound SQL three-valued logic (NULL) query rewrites across SQLite, PostgreSQL, and MySQL.
 
 ## <a name="resources"></a>Resources
 
