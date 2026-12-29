@@ -25,6 +25,7 @@ List of tools and techniques for working with relational databases inspired by o
 - [SQL Server Data Tools](http://msdn.microsoft.com/en-us/data/tools.aspx) - Integrated environment for developers to design and build database and other business intelligence solutions for MS SQL Server stack.
 - [tSQLt](http://tsqlt.org/) - Unit testing framework for SQL Server
 - [MSSqlCLI](https://github.com/dbcli/mssql-cli) - A command-line client for SQL Server with auto-completion and syntax highlighting
+- [Red9 SQL Server Health Check](https://red9.com/sql-server-health-check/) - Free, read-only health check for SQL Server. Runs 145 checks from a Windows PC and ranks what to fix first. Requires a free account.
 
 ## <a name="formatter"></a>Formatters
 
